@@ -1,0 +1,13 @@
+[package]
+name = "yscale-time-alignment"
+description = "Dependency-free fractional-sample delay lines for loudspeaker time alignment, using 4-point Lagrange interpolation with exact relative alignment across channels."
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Jake Nesler <jakenesler@gmail.com>"]
+repository = "https://github.com/Yscale-sh/yscale-time-alignment"
+rust-version = "1.75"
+categories = ["multimedia::audio"]
+keywords = ["dsp", "audio", "delay", "time-alignment", "interpolation"]
+
+[dependencies]
